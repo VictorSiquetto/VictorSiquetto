@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">Atualmente, sou estudante de Engenharia de Software na UMC (Universidade de Mogi das Cruzes), onde estou cursando o terceiro semestre. Utilizo este espaço no GitHub como um portfólio vivo para documentar minha evolução acadêmica e técnica, compartilhando desde projetos da faculdade até estudos independentes voltados para o desenvolvimento de software. Meu objetivo aqui é aplicar na prática os conceitos de arquitetura e desenvolvimento que aprendo em aula, mantendo um registro transparente do meu progresso enquanto busco me consolidar na área de tecnologia.</p>
+<p align="left">Atualmente, sou estudante de Engenharia de Software na UMC (Universidade de Mogi das Cruzes), onde estou cursando o quarto semestre. Utilizo este espaço no GitHub como um portfólio vivo para documentar minha evolução acadêmica e técnica, compartilhando desde projetos da faculdade até estudos independentes voltados para o desenvolvimento de software. Meu objetivo aqui é aplicar na prática os conceitos de arquitetura e desenvolvimento que aprendo em aula, mantendo um registro transparente do meu progresso enquanto busco me consolidar na área de tecnologia.</p>
 
 ###
 
